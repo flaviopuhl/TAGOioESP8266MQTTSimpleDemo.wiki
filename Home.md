@@ -19,5 +19,9 @@ To avoid any useless information, I will focus on what is really necessary for y
 Here is the first step.  
 
 Fix you wifi network name and password:
+
 `const char *ssid                              = "HereYourNetworkID";`
+
 `const char *password                          = "HereYourNetworkPass";`
+
+Fix the broker data
