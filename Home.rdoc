@@ -1,6 +1,6 @@
 Welcome to the TAGOioESP8266MQTTSimpleDemo wiki!
 
-# The Project
+=  The Project
 The idea of this project is to document the steps for integration of ESP8266 and ESP32 devices to an Dashboard on Tago.io by mean of MQTT communication.   
 Tago.io looks like a powerful IoT tool to provide data dashboards, data storage, user interface, with several native resource and easy integration.  But it lacks documentation regarding MQTT integration. 
 
