@@ -20,8 +20,8 @@ Here is the first step.
 
 Fix you wifi network name and password:
 
-`const char *ssid                              = "HereYourNetworkID";
+    `const char *ssid                              = "HereYourNetworkID";
 
-const char *password                          = "HereYourNetworkPass";`
+    const char *password                          = "HereYourNetworkPass";`
 
 Fix the broker data
