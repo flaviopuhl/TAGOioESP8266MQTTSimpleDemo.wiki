@@ -11,24 +11,11 @@ Enjoy
 # Code Example for ESP8266
 The code is uploaded on this git repository.  I developed it on VSCode + Plataformio, but for sure can be easily uploaded on other IDEs, i.e. Arduino IDE.
 
-## Libraries
-`
-/*+--------------------------------------------------------------------------------------+
- *| Libraries                                                                            |
- *+--------------------------------------------------------------------------------------+ */
+To avoid any useless information, I will focus on what is really necessary for you start up and first tryout.  Further questions could be dismissed by studying the raw code.  
 
-#include <Arduino.h>
-
-#include <ESP8266WiFi.h>
-
-#include <PubSubClient.h>                // MQTT
-#include <ArduinoJson.h>                 // MQTT
-`
-Those are the minimum required libraries to run this example.
 
 ## Constants
-`
-/*+--------------------------------------------------------------------------------------+
+`/*+--------------------------------------------------------------------------------------+
  *| Constants declaration                                                                |
  *+--------------------------------------------------------------------------------------+ */
  
@@ -52,8 +39,7 @@ const char *TopicsToPublish[]                 = {
 String DeviceName                             = "TAGOioESP8266MQTT";
 String FirmWareVersion                        = "TAGOioESP8266MQTT_001";
 
-unsigned long previousMillis = 0; 
-` 
+unsigned long previousMillis = 0; ` 
 
 
 
