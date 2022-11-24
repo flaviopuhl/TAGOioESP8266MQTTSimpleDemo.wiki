@@ -15,32 +15,9 @@ To avoid any useless information, I will focus on what is really necessary for y
 
 
 ## Constants
-`/*+--------------------------------------------------------------------------------------+
- *| Constants declaration                                                                |
- *+--------------------------------------------------------------------------------------+ */
- 
- // Insert here the wifi network credentials
-const char *ssid                              = "CasaDoTheodoro1";                       // name of your WiFi network
-const char *password                          = "09012011";                              // password of the WiFi network
 
-const char *ID                                = "ThisIsMyDeviceID";                      // Name of our device, must be unique
-const char* BROKER_MQTT                       = "mqtt.tago.io";                          // MQTT Cloud Broker URL
-unsigned int PORT                             = 8883;
-const char *TOKEN                             = "52d29bd4-58e4-4abc-849c-dcd69c6d962b";
-const char *USER                              = "MQTTTuser";
+Here is the first step.  
 
+Fix you wifi network name and password
 
-// Insert here topics that the device will publish to broker
-const char *TopicsToPublish[]                 = { 
-                                                "data",
-                                                "info"
-                                              };
-
-String DeviceName                             = "TAGOioESP8266MQTT";
-String FirmWareVersion                        = "TAGOioESP8266MQTT_001";
-
-unsigned long previousMillis = 0; ` 
-
-
-
-
+`const char *ssid                              = "CasaDoTheodoro1";`
