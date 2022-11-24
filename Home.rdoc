@@ -8,7 +8,7 @@ This wiki will be split in two pages, one dedicated to the code example and anot
 
 Enjoy
 
-# Code Example for ESP8266
+= Code Example for ESP8266
 The code is uploaded on this git repository.  I developed it on VSCode + Plataformio, but for sure can be easily uploaded on other IDEs, i.e. Arduino IDE.
 
 To avoid any useless information, I will focus on what is really necessary for you start up and first tryout.  Further questions could be dismissed by studying the raw code.  
