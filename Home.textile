@@ -50,3 +50,67 @@ Here on those two constants you can write down the name of your device and sw ve
 String DeviceName                             = "TAGOioESP8266MQTT";
 String FirmWareVersion                        = "TAGOioESP8266MQTT_001";
 </code></pre>
+
+h2. Serialize and Publish
+
+This is the routine responsible to Serialize the data into JSON format and send to the selected topic.
+Looks quite complex, but here the trick:
+# On TAgo.io, go to your MQTT device, emulator tab
+# Select JSON payload and select an example that best suits on your necessity
+# Modify the example (and test it, of course)
+# Copy the example and go to https://arduinojson.org/v6/assistant/#/step1
+# Follow the wizard and copy&paste the auto generated code into the snippet 
+<pre><code>
+void SerializeAndPublish() {
+
+  if (!MQTTclient.connected())                            // Reconnect if connection to MQTT is lost 
+  {    MQTTconnect();      }
+
+  char buffer[1024];                                      // JSON serialization 
+   
+  StaticJsonDocument<512> doc;
+
+    JsonObject doc_0 = doc.createNestedObject();
+    doc_0["variable"] = "DeviceName";
+    doc_0["value"] = DeviceName;
+    doc_0["unit"] = "";
+
+    JsonObject doc_1 = doc.createNestedObject();
+    doc_1["variable"] = "FirmWareVersion";
+    doc_1["value"] = FirmWareVersion;
+    doc_1["unit"] = "";
+
+    JsonObject doc_2 = doc.createNestedObject();
+    doc_2["variable"] = "WiFiRSSI";
+    doc_2["value"] = WiFi.RSSI();
+    doc_2["unit"] = "dB";
+
+    JsonObject doc_3 = doc.createNestedObject();
+    doc_3["variable"] = "IP";
+    doc_3["value"] = WiFi.localIP();
+    doc_3["unit"] = "";
+
+    JsonObject doc_4 = doc.createNestedObject();
+    doc_4["variable"] = "temperature";
+    doc_4["value"] = random(300);
+    doc_4["unit"] = "C";
+
+    JsonObject doc_5 = doc.createNestedObject();
+    doc_5["variable"] = "pressure";
+    doc_5["value"] = random(3000);
+    doc_5["unit"] = "Bar";
+
+    serializeJson(doc, buffer);
+
+    Serial.printf("\nJSON Payload:");
+      Serial.printf("\n");
+    
+    serializeJsonPretty(doc, Serial);                 // Print JSON payload on Serial port        
+      Serial.printf("\n");
+      Serial.println("MQTT Client   : [ Sending message to MQTT topic ]"); 
+      Serial.println("");         
+
+    MQTTclient.publish(TopicsToPublish[0], buffer);    // Publish data to MQTT Broker 
+       
+}
+</code></pre>
