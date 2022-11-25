@@ -1,4 +1,4 @@
-At this page we will describe how to setup the Tago.io
+At this page we will describe how to setup the Tago.io.
 
 h1. The Project
 
@@ -8,3 +8,9 @@ Tago.io looks like a powerful IoT tool to provide data dashboards, data storage,
 This wiki will be split in two pages, one ("here":https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/wiki) dedicated to the code example and another to the Tago.io configuration and tricks.
 
 Enjoy
+
+h2. Create a MQTT Device
+
+# Go to "Devices" and click on "Add device"
+# Select "Custom MQTT"
+# Give a name to it and hit "Create"
