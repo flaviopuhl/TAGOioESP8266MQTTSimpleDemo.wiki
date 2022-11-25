@@ -116,3 +116,24 @@ void SerializeAndPublish() {
     MQTTclient.publish(TopicsToPublish[0], buffer);    // Publish data to MQTT Broker       
 }
 </code></pre>
+
+h2. Setup
+
+Here goes another trick that I took some time to realize.   Since Tago.io broker uses SSL (secure connection and ceritificates) and the ESP's are bad to handle this (look: I am not saying that they do not handle SSL connections, there is a way to do this but it is too much workaround), we need to set the connection insecure.
+
+<pre><code>
+wClient.setInsecure();
+</code></pre>
+
+h2. The end
+
+That is all the changes or tricks you need to do on the ESP side to run this example.  You shall compile an see a result like this:
+<pre><code>
+Building in release mode
+Retrieving maximum program size .pio\build\nodemcuv2\firmware.elf
+Checking size .pio\build\nodemcuv2\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [====      ]  36.0% (used 29468 bytes from 81920 bytes)
+Flash: [====      ]  37.1% (used 387965 bytes from 1044464 bytes)
+========== [SUCCESS] Took 2.73 seconds ==========
+</code></pre>
