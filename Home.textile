@@ -20,17 +20,33 @@ h2. Constants
 
 Here is the first step.  
 
-Fix you wifi network name and password.  
-Give a name for your device. It shall be unique between your devices.
-The token is unique for your device and I will explain where to take it when we go to the Tago.io device configuration.
-The User is more or less useless. It did not make any diference on my tests.
+# Fix you wifi network name and password.  
+# Give a name for your device. It shall be unique between your devices.
+# The token is unique for your device and I will explain where to take it when we go to the Tago.io device configuration.
+# The User is more or less useless. It did not make any difference on my tests.
+
 <pre><code>
 const char *ssid                              = "MyNetworkID";                       
 const char *password                          = "MyNetworkPass";                              
-
 const char *ID                                = "ThisIsMyDeviceID";                      
 const char* BROKER_MQTT                       = "mqtt.tago.io";                          
 unsigned int PORT                             = 8883;
 const char *TOKEN                             = "TokenGivenByTagoioDevice";
 const char *USER                              = "MQTTTuser";
+</code></pre>
+
+At this snippet you shall list the topics you want to publish.  For now, I listed two topics: one (data) contain all the informations I want to publish and other (info) will be used in the future as matter as a debug information, to work more or less as the serial communication and send debug information to the dashboard.
+Keep in mind that in this example I am using JSON format to fill the topic <data>.  That means we can have a lot of information in one unique topic.
+
+<pre><code>
+const char *TopicsToPublish[]                 = { 
+                                                "data",
+                                                "info"
+                                              };
+</code></pre>
+
+Here on those two constants you can write down the name of your device and sw version, as matter of tracking.  I have this on this example to show how to send strings.
+<pre><code>
+String DeviceName                             = "TAGOioESP8266MQTT";
+String FirmWareVersion                        = "TAGOioESP8266MQTT_001";
 </code></pre>
