@@ -39,7 +39,22 @@ Select "Single Device", select you device (in this case it is the MQTT device cr
 Do not forget to hit "Save" on the lower right screen corner. 
 !https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/ActionConfiguration.jpg!
 
+h2. Create your dashboard
 
+Create and name your dashboard.
+Add a new widget.  The "display" widget can handle both string or numeric data.
+When selecting the data to be displayed, select the MQTT device.
+The variable will not come in a drop-down list.  You need to fill the variable name manually. 
++*Now come another trick!!*+ The variable name shall be written in lower case, no matter how do you wrote on the ESP code.
+
+!https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/VariableName.jpg! 
+
+h2. Well Done
+
+At this point you shall have your dashboard working as a charm, prompt showing the data sent by your ESP.
+As said at the beginning, this is only an example to be used as a kick-off. Use your imagination to upgrade.
+
+!https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/Dashboard2.jpg!
 
 
 
