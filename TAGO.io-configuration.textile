@@ -27,6 +27,19 @@ h2. Test it
 Compiling and uploading the code into the ESP and running it, you can go to the "Live Inspector" tab and see the TAGO.io receiving the data from the ESP.
 !https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/Inspector.jpg!
 
+h2. Create an Action to Fill the Bucket
+
+*Here come another trick!!*  To visualize your data on the dashboard, you need to fill your data bucket.   To do this, create and "Action" as below.
+Create a new action, give a name for it, select the "MQTT Topic" option and "Insert to Device Bucket" on the drop-down list.
+!https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/BucketAction.jpg! 
+
+h3. Configure the action
+
+Select "Single Device", select you device (in this case it is the MQTT device created, not the ESP), write down the topic that will be subscribed (it shall be the same written on the ESP code). 
+!https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/ActionConfiguration.jpg!
+
+
+
 
 
 
