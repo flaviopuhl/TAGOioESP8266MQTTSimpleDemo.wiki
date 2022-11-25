@@ -22,5 +22,11 @@ h2. Save the token
 Copy&Paste your token into the ESP code (under the TOKEN constant)
 !https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/CopyToken.jpg!
 
+h2. Test it
+
+Compiling and uploading the code into the ESP and running it, you can go to the "Live Inspector" tab and see the TAGO.io receiving the data from the ESP.
+!https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/Inspector.jpg!
+
+
 
 
