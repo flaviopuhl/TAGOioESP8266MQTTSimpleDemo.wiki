@@ -15,5 +15,12 @@ h2. Create a MQTT Device
 # Select "Custom MQTT"
 # Give a name to it and hit "Create"
 
+!https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/1a.jpg!
+
+h2. Save the token
+
+Copy&Paste your token into the ESP code (under the TOKEN constant)
+!https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/CopyToken.jpg!
+
 
 
