@@ -15,4 +15,5 @@ h2. Create a MQTT Device
 # Select "Custom MQTT"
 # Give a name to it and hit "Create"
 
-!https://user-images.githubusercontent.com/33373207/203984843-715dc651-9ed7-4304-aa91-ba5fe6b8d071.jpg
+![image](https://user-images.githubusercontent.com/33373207/203985299-b6b06aa2-c4e7-4eb8-b115-af01516683d2.png)
+
