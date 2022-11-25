@@ -36,6 +36,7 @@ Create a new action, give a name for it, select the "MQTT Topic" option and "Ins
 h3. Configure the action
 
 Select "Single Device", select you device (in this case it is the MQTT device created, not the ESP), write down the topic that will be subscribed (it shall be the same written on the ESP code). 
+Do not forget to hit "Save" on the lower right screen corner. 
 !https://github.com/flaviopuhl/TAGOioESP8266MQTTSimpleDemo/blob/main/wiki_images/ActionConfiguration.jpg!
 
 
